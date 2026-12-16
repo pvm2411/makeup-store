@@ -7,6 +7,21 @@ import streamlit as st
 API_URL = "https://dummyjson.com/products/category/beauty"
 
 st.set_page_config(page_title="Online Makeup Products Store", page_icon="💄", layout="wide")
+hide_github_icon = """
+    <style>
+    /* ઉપરનો આખો ટૂલબાર (GitHub આઇકોન, Share, Star, 3-dots) છુપાવવા માટે */
+    [data-testid="stToolbar"] {
+        visibility: hidden;
+        display: none;
+    }
+    /* નીચેનું 'Hosted with Streamlit' ફૂટર છુપાવવા માટે */
+    footer {
+        visibility: hidden;
+        display: none;
+    }
+    </style>
+"""
+st.markdown(hide_github_icon, unsafe_allow_html=True)
 
 
 @st.cache_data(ttl=600)
